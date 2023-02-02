@@ -60,6 +60,7 @@ export EDITOR=vim
 export PAGER=less
 export LESS=XR
 export XDG_CONFIG_HOME=$HOME/.config
+export PG_COLOR=auto
 
 # Aliases for typos
 alias mkdit=mkdir
