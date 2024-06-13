@@ -44,3 +44,5 @@
 	enabled = true
 [includeIf "hasconfig:remote.*.url:**fivetran/**"]
 	path = config-fivetran
+[advice]
+	skippedCherryPicks = false
