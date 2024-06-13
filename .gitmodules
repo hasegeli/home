@@ -55,3 +55,6 @@
 [submodule ".vim/bundle/nix"]
 	path = .vim/bundle/nix
 	url = https://github.com/LnL7/vim-nix.git
+[submodule ".vim/bundle/localvimrc"]
+	path = .vim/bundle/localvimrc
+	url = https://github.com/embear/vim-localvimrc.git
