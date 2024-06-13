@@ -57,9 +57,6 @@ set statusline+=%#warningmsg#
 set statusline+=%{SyntasticStatuslineFlag()}
 set statusline+=%*
 
-" Remove trilling whitespaces
-autocmd BufWritePre,BufRead *.c,*.conf,*.cpp,*.css,*.erb,*.java,*.js,*.json,*.md,*.nix,*.php,*.pp,*.proto,*.py,*.rst,*.sh,*.sql,*.yaml :%s/\s\+$//e
-
 " Re-formatting
 au FileType sql setl formatprg=$HOME/.vim/bin/pgformatter/pg_format\ -
 
@@ -96,3 +93,6 @@ if &diff
 	syntax off
 	set nospell
 endif
+
+"Remove all trailing whitespace by pressing F5
+nnoremap <F5> :let _s=@/<Bar>:%s/\s\+$//e<Bar>:let @/=_s<Bar><CR>
