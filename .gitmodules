@@ -58,3 +58,6 @@
 [submodule ".vim/bundle/localvimrc"]
 	path = .vim/bundle/localvimrc
 	url = https://github.com/embear/vim-localvimrc.git
+[submodule ".vim/bundle/textutil"]
+	path = .vim/bundle/textutil
+	url = https://github.com/vim-scripts/textutil.vim.git
