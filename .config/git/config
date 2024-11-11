@@ -1,6 +1,7 @@
 [user]
 	name = Emre Hasegeli
 	email = emre@hasegeli.com
+	signingkey = /Users/emre.hasegeli/.ssh/sign_ed25519.pub
 [core]
 	ignorecase = false
 	pager = less -Rx4
@@ -46,3 +47,7 @@
 	path = config-fivetran
 [advice]
 	skippedCherryPicks = false
+[gpg]
+	format = ssh
+[commit]
+	gpgsign = true
