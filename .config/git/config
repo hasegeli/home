@@ -6,12 +6,15 @@
 	ignorecase = false
 	pager = less -Rx4
 	autocrlf = false
+	untrackedcache = true
+	fsmonitor = true
 [alias]
 	ls = log --graph --pretty=format:'%Cred%h%Creset%C(yellow)%d%Creset - %C(bold blue)%an%Creset: %s %Cgreen(%cr)' --abbrev-commit --date=relative
 [branch]
 	autosetuprebase = always
 [fetch]
 	prune = true
+	writecommitgraph = true
 [push]
 	default = simple
 	autoSetupRemote = true
@@ -51,3 +54,5 @@
 	format = ssh
 [commit]
 	gpgsign = true
+[maintenance]
+	repo = /Users/emre.hasegeli/Developer/fivetran/engineering
