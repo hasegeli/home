@@ -21,6 +21,9 @@ set history=10000
 set colorcolumn=80
 set hlsearch
 set spell spelllang=en
+set background=dark
+colorscheme solarized
+set termguicolors
 
 " Smart case-sensitivity
 "
